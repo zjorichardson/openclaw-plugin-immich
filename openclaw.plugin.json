@@ -1,0 +1,31 @@
+{
+  "id": "immich",
+  "name": "Immich",
+  "version": "0.1.0",
+  "description": "Interact with Immich photo/video server - search, browse albums, and manage assets",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "url": {
+        "type": "string",
+        "description": "Immich server URL (e.g., https://photos.example.com)"
+      },
+      "apiKey": {
+        "type": "string",
+        "description": "Immich API key"
+      }
+    },
+    "required": ["url", "apiKey"]
+  },
+  "uiHints": {
+    "url": {
+      "label": "Server URL",
+      "placeholder": "https://photos.example.com"
+    },
+    "apiKey": {
+      "label": "API Key",
+      "sensitive": true
+    }
+  }
+}
